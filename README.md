@@ -187,7 +187,8 @@ distributed under [CC BY 4.0](LICENSE).
 Apps for using Odoo on phones and tablets.
 
 - [Go for Odoo](https://odoo.neos-technologies.co.uk) - Native iOS and Android
-  client for versions 17–20, Community and Enterprise (commercial, free trial).
+  client for versions 17–20, Community and Enterprise (commercial: 14-day free trial, then a one-off
+  £7.99 purchase).
 
 ## Websites
 
