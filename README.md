@@ -14,6 +14,7 @@ distributed under [CC BY 4.0](LICENSE).
 - [Books](#books)
 - [Repositories](#repositories)
 - [Tools](#tools)
+- [Mobile Apps](#mobile-apps)
 - [Websites](#websites)
 - [YouTube Channels](#youtube-channels)
 - [Courses](#courses)
@@ -180,6 +181,13 @@ distributed under [CC BY 4.0](LICENSE).
 
 - [odoo-fa-icons](https://docs.huihoo.com/odoo/training/reference-material/odoo-icon-smart-buttons.pdf) - Icons
   for buttons.
+
+## Mobile Apps
+
+Apps for using Odoo on phones and tablets.
+
+- [Go for Odoo](https://odoo.neos-technologies.co.uk) - Native iOS and Android
+  client for versions 17–20, Community and Enterprise (commercial, free trial).
 
 ## Websites
 
